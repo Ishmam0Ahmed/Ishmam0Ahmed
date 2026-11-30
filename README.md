@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/📍_Dhaka,_Bangladesh-0d1117?style=for-the-badge" alt="Dhaka, Bangladesh"/>
   <img src="https://img.shields.io/badge/🎓_East_West_University-0d1117?style=for-the-badge" alt="East West University"/>
   <img src="https://img.shields.io/badge/🏆_Dean's_List-0d1117?style=for-the-badge" alt="Dean's List"/>
-  <img src="https://img.shields.io/badge/CGPA-3.71_%2F_4.00-7c3aed?style=for-the-badge" alt="CGPA 3.71 / 4.00"/>
+  <img src="https://img.shields.io/badge/🎖️_100%25_Merit_Scholarship-7c3aed?style=for-the-badge" alt="100% Merit Scholarship"/>
 </p>
 
 <p align="center">
@@ -74,9 +74,8 @@
 
 **B.Sc. in Computer Science and Engineering** (Data Science major) · East West University, Dhaka · 2023 – 2027 (expected)
 
-- **CGPA 3.71 / 4.00**
-- 🏆 **Dean's List & Merit Scholarship** (Spring 2026, term GPA 4.00)
-- 🎖️ **Medha Lalon Scholarship** (Spring 2024 and Spring 2025)
+- 🎖️ **Medha Lalon Scholarship** recipient throughout my degree
+- 🏆 **Dean's List** and a **100% Merit Scholarship** (Spring 2026)
 
 <details>
 <summary><b>Relevant coursework</b> (click to expand)</summary>
