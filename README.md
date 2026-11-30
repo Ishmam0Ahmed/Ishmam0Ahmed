@@ -1,48 +1,97 @@
-# Hi, I'm Ishmam Ahmed 👋
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Ishmam Ahmed — AI/ML · Medical Imaging · Data Science"/>
+</p>
 
-**CSE undergraduate (Data Science major) at East West University, Dhaka** · graduating April 2027
+<p align="center">
+  <img src="https://img.shields.io/badge/📍_Dhaka,_Bangladesh-0d1117?style=for-the-badge" alt="Dhaka, Bangladesh"/>
+  <img src="https://img.shields.io/badge/🎓_East_West_University-0d1117?style=for-the-badge" alt="East West University"/>
+  <img src="https://img.shields.io/badge/🏆_Dean's_List-0d1117?style=for-the-badge" alt="Dean's List"/>
+  <img src="https://img.shields.io/badge/CGPA-3.71_%2F_4.00-7c3aed?style=for-the-badge" alt="CGPA 3.71 / 4.00"/>
+</p>
 
-Most of my recent work is deep learning for medical imaging: building models that are accurate and that can explain their decisions. I'm working toward a career as an **AI/ML engineer**.
+<p align="center">
+  <img src="assets/terminal.svg" width="92%" alt="Terminal: whoami — Ishmam Ahmed, CSE undergrad (Data Science) at East West University; focus: deep learning for medical imaging, explainable AI, computer vision; goal: AI/ML Engineer"/>
+</p>
 
-- 🔬 **Currently:** final-year capstone on computer vision for antibiotic-susceptibility test (AST) plates
-- 🧠 **Interests:** medical image analysis · explainable AI · computer vision
-- 📍 Dhaka, Bangladesh
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-<!-- Add contact links here, e.g. [LinkedIn](https://www.linkedin.com/in/your-id) · [Email](mailto:you@example.com) -->
+## ⚡ Right now
 
----
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🤖 Machine Learning</h3>
+      <sub><code>CSE475</code></sub><br><br>
+      Bangla <b>grapheme-to-phoneme (G2P)</b> mini project on Kaggle, which I'm developing into a research paper.
+    </td>
+    <td width="33%" valign="top">
+      <h3>🌱 Green Computing</h3>
+      <sub><code>CSE407</code></sub><br><br>
+      Group research paper: <i>Green AI: A Comparative Study of Energy Consumption and Carbon Emissions Across Machine Learning Models</i>.
+    </td>
+    <td width="33%" valign="top">
+      <h3>🔬 Capstone</h3>
+      <sub><code>Final year</code></sub><br><br>
+      Computer vision for reading <b>antibiotic-susceptibility test (AST)</b> plate images.
+    </td>
+  </tr>
+</table>
 
-### 🛠️ Tech
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-**Machine learning & data**<br>
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+## 🧰 Tech stack
 
-**Web & apps**<br>
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+<table>
+  <tr>
+    <td><b>AI / ML &amp; data</b></td>
+    <td><img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,opencv" alt="Python, PyTorch, TensorFlow, scikit-learn, OpenCV"/></td>
+  </tr>
+  <tr>
+    <td><b>Web &amp; apps</b></td>
+    <td><img src="https://skillicons.dev/icons?i=ts,react,vite,tailwind,firebase,php,mysql,html,css" alt="TypeScript, React, Vite, Tailwind CSS, Firebase, PHP, MySQL, HTML, CSS"/></td>
+  </tr>
+  <tr>
+    <td><b>Systems &amp; tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=c,cpp,linux,git,github,vercel,vscode" alt="C, C++, Linux, Git, GitHub, Vercel, VS Code"/></td>
+  </tr>
+</table>
 
-**Systems & networking**<br>
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+<img src="assets/divider.svg" width="100%" alt=""/>
 
----
-
-### 📌 Featured projects
+## 🚀 Featured projects
 
 | Project | What it is | Stack |
 |---|---|---|
-| [**OSCC Attention-CNN Ensemble**](https://github.com/Ishmam0Ahmed/oscc-attention-cnn-ensemble) | Oral cancer detection from histopathology images: 94.31% accuracy and 100% sensitivity, with Grad-CAM explainability (with Hasnat Abdullah) | PyTorch |
-| [**XpenceX**](https://github.com/Ishmam0Ahmed/XpenceX-AI-Powered-Expense-Tracker) · [live demo](https://xpence-x-ai-powered-expense-tracker.vercel.app) | AI expense tracker with voice input, receipt scanning and a Gemini assistant | React, TypeScript, Firebase, Gemini |
-| [**GreenTech Enterprise Network**](https://github.com/Ishmam0Ahmed/Greentech-enterprise-network) | Two-building enterprise network: VLSM, RIPv2, centralized DHCP/DNS/Email and PAT | Cisco Packet Tracer |
-| [**EWU Library Management System**](https://github.com/Ishmam0Ahmed/EWU-Library-Management-System) | Role-based library system with loans, reservations and fines | PHP, MySQL |
-| [**Train Ticket Reservation System**](https://github.com/Ishmam0Ahmed/train-ticket-reservation-system) | Console booking system built on linked lists, stacks and queues | C++ |
+| 🧬 [**OSCC Attention-CNN Ensemble**](https://github.com/Ishmam0Ahmed/oscc-attention-cnn-ensemble) | Oral cancer detection from histopathology images: **94.31% accuracy, 100% sensitivity**, with Grad-CAM explainability (with Hasnat Abdullah) | PyTorch |
+| 💸 [**XpenceX**](https://github.com/Ishmam0Ahmed/XpenceX-AI-Powered-Expense-Tracker) · [live demo](https://xpence-x-ai-powered-expense-tracker.vercel.app) | AI expense tracker with voice input, receipt scanning and a Gemini assistant | React, TypeScript, Firebase, Gemini |
+| 🌐 [**GreenTech Enterprise Network**](https://github.com/Ishmam0Ahmed/Greentech-enterprise-network) | Two-building enterprise network: VLSM, RIPv2, centralized DHCP/DNS/Email and PAT | Cisco Packet Tracer |
+| 📚 [**EWU Library Management System**](https://github.com/Ishmam0Ahmed/EWU-Library-Management-System) | Role-based library system with loans, reservations and fines | PHP, MySQL |
+| 🚆 [**Train Ticket Reservation System**](https://github.com/Ishmam0Ahmed/train-ticket-reservation-system) | Console booking system built on linked lists, stacks and queues | C++ |
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+## 🎓 Education
+
+**B.Sc. in Computer Science and Engineering** (Data Science major) · East West University, Dhaka · 2023 – 2027 (expected)
+
+- **CGPA 3.71 / 4.00**
+- 🏆 **Dean's List & Merit Scholarship** (Spring 2026, term GPA 4.00)
+- 🎖️ **Medha Lalon Scholarship** (Spring 2024 and Spring 2025)
+
+<details>
+<summary><b>Relevant coursework</b> (click to expand)</summary>
+<br>
+
+| Area | Courses |
+|---|---|
+| 🤖 **AI, ML & data** | Artificial Intelligence · Digital Image Processing · Statistics for Data Science · Statistics and Probability · Linear Algebra · Machine Learning *(in progress)* |
+| 🧮 **Core CS** | Structured Programming · Object-Oriented Programming · Data Structures · Algorithms · Discrete Mathematics |
+| 🖥️ **Systems** | Operating Systems · Computer Architecture · Digital Logic Design · Data Communications · Computer Networks |
+| 🛠️ **Software & databases** | Database Systems · Software Engineering · Information System Analysis and Design |
+| 🌱 **Sustainable computing** | Green Computing *(in progress)* |
+
+</details>
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+<!-- Add contact links here, e.g. [LinkedIn](https://www.linkedin.com/in/your-id) · [Email](mailto:you@example.com) -->
