@@ -22,7 +22,7 @@
     <td width="33%" valign="top">
       <h3>🤖 Machine Learning</h3>
       <sub><code>CSE475</code></sub><br><br>
-      Bangla <b>grapheme-to-phoneme (G2P)</b> mini project on Kaggle, which I'm developing into a research paper.
+      <a href="https://github.com/Ishmam0Ahmed/g2p-cmudict-rnn-attention-transformer"><b>Grapheme-to-phoneme (G2P)</b></a> mini project: five seq2seq models across seven training sizes on CMUdict, which I'm developing into a research paper.
     </td>
     <td width="33%" valign="top">
       <h3>🌱 Green Computing</h3>
@@ -63,6 +63,7 @@
 | Project | What it is | Stack |
 |---|---|---|
 | 🧬 [**OSCC Attention-CNN Ensemble**](https://github.com/Ishmam0Ahmed/oscc-attention-cnn-ensemble) | Oral cancer detection from histopathology images: **94.31% accuracy, 100% sensitivity**, with Grad-CAM explainability (with Hasnat Abdullah) | PyTorch |
+| 🗣️ [**G2P: RNNs vs Attention vs Transformers**](https://github.com/Ishmam0Ahmed/g2p-cmudict-rnn-attention-transformer) | Spelling-to-pronunciation on CMUdict: 5 seq2seq models × 7 training sizes (70 runs). Attention cuts word error by **21 points** with 1k training words; best **28.1% WER / 7.3% PER** on unseen words | PyTorch |
 | 💸 [**XpenceX**](https://github.com/Ishmam0Ahmed/XpenceX-AI-Powered-Expense-Tracker) · [live demo](https://xpence-x-ai-powered-expense-tracker.vercel.app) | AI expense tracker with voice input, receipt scanning and a Gemini assistant | React, TypeScript, Firebase, Gemini |
 | 🌐 [**GreenTech Enterprise Network**](https://github.com/Ishmam0Ahmed/Greentech-enterprise-network) | Two-building enterprise network: VLSM, RIPv2, centralized DHCP/DNS/Email and PAT | Cisco Packet Tracer |
 | 📚 [**EWU Library Management System**](https://github.com/Ishmam0Ahmed/EWU-Library-Management-System) | Role-based library system with loans, reservations and fines | PHP, MySQL |
