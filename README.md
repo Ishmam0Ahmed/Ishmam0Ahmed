@@ -68,6 +68,7 @@
 | 🌐 [**GreenTech Enterprise Network**](https://github.com/Ishmam0Ahmed/Greentech-enterprise-network) | Two-building enterprise network: VLSM, RIPv2, centralized DHCP/DNS/Email and PAT | Cisco Packet Tracer |
 | 📚 [**EWU Library Management System**](https://github.com/Ishmam0Ahmed/EWU-Library-Management-System) | Role-based library system with loans, reservations and fines | PHP, MySQL |
 | 🚆 [**Train Ticket Reservation System**](https://github.com/Ishmam0Ahmed/train-ticket-reservation-system) | Console booking system built on linked lists, stacks and queues | C++ |
+| 🪑 [**3D Lamp & Stool in AutoCAD**](https://github.com/Ishmam0Ahmed/autocad-3d-lamp-and-stool) | Table lamp and stool built as 3D solids to dimensioned specs: extrude, revolve, Boolean operations, ROTATE3D assembly, materials and rendering | AutoCAD |
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
