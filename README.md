@@ -48,7 +48,7 @@
   </tr>
   <tr>
     <td><b>Web &amp; apps</b></td>
-    <td><img src="https://skillicons.dev/icons?i=ts,react,vite,tailwind,firebase,php,mysql,html,css" alt="TypeScript, React, Vite, Tailwind CSS, Firebase, PHP, MySQL, HTML, CSS"/></td>
+    <td><img src="https://skillicons.dev/icons?i=js,ts,react,vite,tailwind,firebase,php,mysql,html,css" alt="JavaScript, TypeScript, React, Vite, Tailwind CSS, Firebase, PHP, MySQL, HTML, CSS"/></td>
   </tr>
   <tr>
     <td><b>Systems &amp; tools</b></td>
@@ -63,6 +63,7 @@
 | Project | What it is | Stack |
 |---|---|---|
 | 🧬 [**OSCC Attention-CNN Ensemble**](https://github.com/Ishmam0Ahmed/oscc-attention-cnn-ensemble) | Oral cancer detection from histopathology images: **94.31% accuracy, 100% sensitivity**, with Grad-CAM explainability (with Hasnat Abdullah) | PyTorch |
+| ✍️ [**Likhi: Banglish → Bangla**](https://github.com/Ishmam0Ahmed/likhi-bangla-transliteration) · [live demo](https://ishmam0ahmed.github.io/likhi-bangla-transliteration/) | Transliteration engine: a character-level Transformer (2.2M params) plus a Kneser-Ney bigram language model, decoded with Viterbi over sentence context. **19.8% sentence WER** on Google's Dakshina test set (rules: 62.7%). Runs fully in the browser as int8 weights in a Web Worker | PyTorch, JavaScript |
 | 🌫️ [**Bangladesh Air Quality Forecast**](https://github.com/Ishmam0Ahmed/bangladesh-air-quality-forecast) · [live demo](https://ishmam0ahmed.github.io/bangladesh-air-quality-forecast/) | Live PM2.5 for 8 cities with a 24-hour forecast from ridge regression models that train in the browser, backtested against baselines on every load | JavaScript, GitHub Actions |
 | 🗣️ [**G2P: RNNs vs Attention vs Transformers**](https://github.com/Ishmam0Ahmed/g2p-cmudict-rnn-attention-transformer) | Spelling-to-pronunciation on CMUdict: 5 seq2seq models × 7 training sizes (70 runs). Attention cuts word error by **21 points** with 1k training words; best **28.1% WER / 7.3% PER** on unseen words | PyTorch |
 | 💸 [**XpenceX**](https://github.com/Ishmam0Ahmed/XpenceX-AI-Powered-Expense-Tracker) · [live demo](https://xpence-x-ai-powered-expense-tracker.vercel.app) | AI expense tracker with voice input, receipt scanning and a Gemini assistant | React, TypeScript, Firebase, Gemini |
